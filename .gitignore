@@ -35,3 +35,6 @@ pnpm-debug.log*
 
 # Node.js
 node_modules/
+
+# Local Node version preference; Dependabot rejects its value
+.nvmrc
