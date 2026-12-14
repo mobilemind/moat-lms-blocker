@@ -83,8 +83,8 @@ enforces this on every PR.
 
 This project intentionally tracks the latest stable releases. Do not flag versions of
 GitHub Actions (e.g., `actions/checkout`), Node.js, npm, or AGLint as
-"potentially non-existent" or "unverified." Trust the versions in `.nvmrc`,
-`package.json` engines, and workflow files.
+"potentially non-existent" or "unverified." Trust the versions in
+`package.json` engines and workflow files.
 
 ## PR Review Guidelines
 
